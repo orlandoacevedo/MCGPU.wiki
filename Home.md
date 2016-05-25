@@ -2,8 +2,8 @@
 
 ## Summer 2016
 - [X] Update Makefile to:
-    - [ ] Compile with GCC without OpenACC (CPU-only/no GPU) (In progress: Brandon)
-    - [ ] Compile with PGCC with -ta=multicore
+    - [X] Compile with GCC without OpenACC (CPU-only/no GPU)
+    - [ ] Compile with PGCC with -ta=multicore (In progress: Brandon)
     - [ ] Compile with GCC with OpenACC
 - [ ] Fix CLI args and design to accommodate varying cutoff methods (brute-force, matrix, NLC, Verlet)
 - [ ] Integrate Verlet support (from branch)
