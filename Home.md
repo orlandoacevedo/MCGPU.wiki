@@ -2,7 +2,7 @@
 
 ## Summer 2016
 ### Chemistry/Major Functionality
-- [ ] Implement NLC on CPU
+- [ ] Implement/find code for NLC on CPU
 - [ ] Integrate Verlet on CPU (from branch)
 - [ ] Support NPT ensembles
 - [ ] Support molecule flexibility
