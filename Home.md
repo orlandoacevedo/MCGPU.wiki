@@ -1,14 +1,28 @@
 # TODO
 
-## Summer 2016
+## Critical Path (NSF Objectives)
+
+```
+    Flexibility
+    ↙         ↘
+Solutes    Step Parallelism
+   ↓
+ QM/MM
+```
+
 ### Chemistry/Major Functionality
-- [ ] Support molecule flexibility (In progress: Brandon)
+- [ ] Support molecule flexibility (In progress: Brandon Su16, Mitch Fa16)
 - [ ] Implement/find code for NLC on CPU
 - [ ] Integrate Verlet on CPU (from branch)
-- [ ] Support NPT ensembles
-- [ ] Ewald summations
 - [ ] Parallelize NLC on GPU
 - [ ] Parallelize Verlet on GPU
+- [ ] Support NPT ensembles
+- [ ] Quadratic feathering
+- [ ] Ewald summations
+- [ ] Step parallelism
+- [ ] Free energy perturbation calculations
+- [ ] Solutes
+- [ ] QM/MM
 
 ### Design, Cleanup, and Documentation
 - [X] Update Makefile to compile with GCC without OpenACC (CPU-only/no GPU)
@@ -19,11 +33,5 @@
 - [ ] Update Makefile to compile with PGCC with -ta=multicore (In progress: Brandon)
 - [ ] Update Makefile to compile with GCC with OpenACC
 
-### Backlog
-- [ ] Zmat explicit conversion script
-- [ ] Quadratic feathering
-
-## Before June 2017
-- [ ] Step parallelism
-- [ ] Free energy perturbation calculations
-- [ ] QM/MM
+### Inessential
+- [ ] Zmat explicit conversion script - add implicit angles to Z-matrix file
