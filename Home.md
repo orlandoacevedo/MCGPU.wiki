@@ -3,11 +3,11 @@
 ## Critical Path (NSF Objectives)
 
 ```
-    Flexibility
+    Flexibility                   Finish by December 2016
     ↙         ↘
-Solutes    Step Parallelism
+Solutes    Step Parallelism       Finish by May 2017
    ↓
- QM/MM
+ QM/MM                            Finish by August 2017
 ```
 
 ### Chemistry/Major Functionality
